@@ -6,7 +6,7 @@
 
 **เดือนนี้เงินหมดไปกับอะไร?** แอปจดรายจ่ายที่เร็ว เป็นส่วนตัว ใช้งานได้แม้ไม่มีอินเทอร์เน็ต ทั้งบนมือถือและบนเบราว์เซอร์
 
-[**เปิดแอป**](https://expense-bill.vercel.app) · [แจ้งปัญหา](https://github.com/Ssuppanut/My-Expense/issues) · [ความเป็นส่วนตัว](https://expense-bill.vercel.app/privacy)
+[**เปิดแอป**](https://expense-bill.vercel.app) · [แจ้งปัญหา](https://github.com/Ssuppanut/expense-bill/issues) · [ความเป็นส่วนตัว](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · **ไทย** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · [中文](README.zh.md)
 
@@ -54,8 +54,8 @@ My Expense คือแอปเล็กๆ สำหรับคนที่�
 clone ไปใช้ได้เลย ต้องมี Node.js 20.19+ หรือ 22.12+ และ npm
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

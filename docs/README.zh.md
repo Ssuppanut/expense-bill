@@ -6,7 +6,7 @@
 
 **这个月的钱花到哪里去了？** 一款快速、私密、可离线使用的记账应用，手机和浏览器都能用。
 
-[**打开应用**](https://expense-bill.vercel.app) · [反馈问题](https://github.com/Ssuppanut/My-Expense/issues) · [隐私](https://expense-bill.vercel.app/privacy)
+[**打开应用**](https://expense-bill.vercel.app) · [反馈问题](https://github.com/Ssuppanut/expense-bill/issues) · [隐私](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · [ไทย](README.th.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · **中文**
 
@@ -54,8 +54,8 @@ My Expense 是一款小应用，适合想知道钱花在哪里，却不想用表
 可以直接 clone 后使用。需要 Node.js 20.19+ 或 22.12+ 和 npm。
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

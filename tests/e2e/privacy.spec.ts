@@ -25,7 +25,7 @@ test.describe('on a brand new device', () => {
     await expect(page.getByText('Google API Services User Data Policy')).toBeVisible();
     await expect(page.getByRole('link', { name: en.privacy!.contactLink })).toHaveAttribute(
       'href',
-      'https://github.com/Ssuppanut/My-Expense/issues',
+      'https://github.com/Ssuppanut/expense-bill/issues',
     );
     // Reloading the address works too (the host serves the app for this path).
     await page.reload();

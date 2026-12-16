@@ -6,7 +6,7 @@
 
 **Ke mana uang saya bulan ini?** Pencatat pengeluaran yang cepat dan privat, bisa dipakai offline di ponsel maupun browser.
 
-[**Buka aplikasi**](https://expense-bill.vercel.app) · [Laporkan masalah](https://github.com/Ssuppanut/My-Expense/issues) · [Privasi](https://expense-bill.vercel.app/privacy)
+[**Buka aplikasi**](https://expense-bill.vercel.app) · [Laporkan masalah](https://github.com/Ssuppanut/expense-bill/issues) · [Privasi](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · [ไทย](README.th.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **Bahasa Indonesia** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · [中文](README.zh.md)
 
@@ -54,8 +54,8 @@ Buka **<https://expense-bill.vercel.app>**. Untuk melihat-lihat dulu, ketuk "Mua
 Anda bisa meng-clone dan langsung memakainya. Butuh Node.js 20.19+ atau 22.12+ dan npm.
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

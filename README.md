@@ -6,7 +6,7 @@
 
 **Where did my money go this month?** A fast, private expense tracker that works offline, on your phone or in the browser.
 
-[**Open the app**](https://expense-bill.vercel.app) · [Report a bug](https://github.com/Ssuppanut/My-Expense/issues) · [Privacy](https://expense-bill.vercel.app/privacy)
+[**Open the app**](https://expense-bill.vercel.app) · [Report a bug](https://github.com/Ssuppanut/expense-bill/issues) · [Privacy](https://expense-bill.vercel.app/privacy)
 
 **English** · [ไทย](docs/README.th.md) · [Deutsch](docs/README.de.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Bahasa Indonesia](docs/README.id.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Português](docs/README.pt.md) · [中文](docs/README.zh.md)
 
@@ -61,8 +61,8 @@ Open **<https://expense-bill.vercel.app>**. Tap "Load sample data" in the empty 
 You can clone it and use it right away. You need Node.js 20.19+ or 22.12+ and npm.
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

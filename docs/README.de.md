@@ -6,7 +6,7 @@
 
 **Wohin ist mein Geld diesen Monat geflossen?** Ein schneller, privater Ausgaben-Tracker, der offline funktioniert, auf dem Handy und im Browser.
 
-[**App öffnen**](https://expense-bill.vercel.app) · [Fehler melden](https://github.com/Ssuppanut/My-Expense/issues) · [Datenschutz](https://expense-bill.vercel.app/privacy)
+[**App öffnen**](https://expense-bill.vercel.app) · [Fehler melden](https://github.com/Ssuppanut/expense-bill/issues) · [Datenschutz](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · [ไทย](README.th.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · [中文](README.zh.md)
 
@@ -54,8 +54,8 @@ Alles wird **auf Ihrem Gerät** gespeichert. Es gibt keine Anmeldung und keinen 
 Sie können das Projekt klonen und sofort nutzen. Sie brauchen Node.js 20.19+ oder 22.12+ und npm.
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

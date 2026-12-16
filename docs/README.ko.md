@@ -6,7 +6,7 @@
 
 **이번 달 돈은 어디로 갔을까?** 빠르고 프라이빗하며 오프라인에서도 되는 지출 기록 앱. 휴대폰에서도 브라우저에서도 쓸 수 있습니다.
 
-[**앱 열기**](https://expense-bill.vercel.app) · [문제 신고](https://github.com/Ssuppanut/My-Expense/issues) · [개인정보](https://expense-bill.vercel.app/privacy)
+[**앱 열기**](https://expense-bill.vercel.app) · [문제 신고](https://github.com/Ssuppanut/expense-bill/issues) · [개인정보](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · [ไทย](README.th.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · **한국어** · [Português](README.pt.md) · [中文](README.zh.md)
 
@@ -54,8 +54,8 @@ My Expense는 스프레드시트, 계정, 광고 없이 돈이 어디로 가는�
 clone해서 바로 쓸 수 있습니다. Node.js 20.19+ 또는 22.12+ 와 npm이 필요합니다.
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { formatDay } from '@/lib/dates';
 
 export const PRIVACY_UPDATED = '2026-12-12';
-export const CONTACT_URL = 'https://github.com/Ssuppanut/My-Expense/issues';
+export const CONTACT_URL = 'https://github.com/Ssuppanut/expense-bill/issues';
 
 const SECTIONS = ['data', 'drive', 'google', 'sharing', 'control'] as const;
 
