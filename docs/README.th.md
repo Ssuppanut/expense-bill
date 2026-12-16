@@ -51,7 +51,7 @@ My Expense คือแอปเล็กๆ สำหรับคนที่�
 
 ### รันสำเนาของคุณเอง
 
-clone ไปใช้ได้เลย ต้องมี Node.js 20.19+ หรือ 22.12+ และ npm
+clone ไปใช้ได้เลย ต้องมี Node.js 22.22.2+ หรือ 24.15+ และ npm
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git

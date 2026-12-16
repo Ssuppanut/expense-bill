@@ -51,7 +51,7 @@ My Expense は、表計算ソフトもアカウントも広告もなしで、お
 
 ### 自分用のコピーを動かす
 
-clone してすぐ使えます。Node.js 20.19+ または 22.12+ と npm が必要です。
+clone してすぐ使えます。Node.js 22.22.2+ または 24.15+ と npm が必要です。
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git

@@ -51,7 +51,7 @@ My Expense는 스프레드시트, 계정, 광고 없이 돈이 어디로 가는�
 
 ### 내 사본 직접 실행
 
-clone해서 바로 쓸 수 있습니다. Node.js 20.19+ 또는 22.12+ 와 npm이 필요합니다.
+clone해서 바로 쓸 수 있습니다. Node.js 22.22.2+ 또는 24.15+ 와 npm이 필요합니다.
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git

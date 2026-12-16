@@ -58,7 +58,7 @@ Open **<https://expense-bill.vercel.app>**. Tap "Load sample data" in the empty 
 
 ### Run your own copy
 
-You can clone it and use it right away. You need Node.js 20.19+ or 22.12+ and npm.
+You can clone it and use it right away. You need Node.js 22.22.2+ or 24.15+ and npm.
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git
@@ -116,7 +116,7 @@ For the end to end tests, install the Playwright browser once with `npx playwrig
 
 ```
 src/
-  app/            App.tsx, router.tsx, Layout.tsx (tab bar / left rail, FAB), pages/
+  app/            App.tsx, router.tsx, Layout.tsx (tab bar / left rail, FAB), pages/ (incl. privacy)
   components/
     ui/           shadcn style primitives (Radix, vaul drawer, sonner toasts), responsive menu and
                   popover (sheet on mobile), date field and the lazy desktop calendar
@@ -125,6 +125,7 @@ src/
     transactions/ row (swipe and menu delete), category filter, delete with undo
     settings/     page header, category dialogs, language and currency pickers
     subscriptions/ bill form sheet
+    welcome/      first-run screen: language, currency, keep data here or connect Google Drive
   db/
     db.ts         Dexie instance, schema v1 and v2 with the one v2 upgrade
     migrate.ts    pure v1 to v2 mapping, shared by the upgrade and v1 backup import
@@ -144,11 +145,16 @@ src/
     titles.ts     item name suggestions
     aggregate.ts  pure aggregation functions used by the dashboard and list
     csv.ts        CSV parse and serialize
+    backup.ts     backup file sharing and reminder rules
+    googleDrive.ts  optional Google Drive backup (sign-in, upload, restore)
+    welcome.ts    whether to show the first-run screen
   hooks/          live query hooks, locale, theme, month URL param, bill runner, useIsDesktop
 tests/
-  unit/           locale, locale files, money, dates, aggregate, subscriptions, migration, csv, repo, keypad, titles, categories, calendar, useIsDesktop
+  unit/           locale, locale files, money, dates, aggregate, subscriptions, migration, csv, repo, keypad,
+                  titles, categories, calendar, useIsDesktop, backup, Google Drive, bill edits
   e2e/            smoke.spec.ts (Thai), locale-subscriptions.spec.ts (German, Japanese, bills),
-                  bills-sheets-calendar.spec.ts (English, 375 and 1280 px)
+                  bills-sheets-calendar.spec.ts (English, 375 and 1280 px), plus specs for welcome,
+                  privacy, backup, Google Drive, bill editing and the keypad calculator
 ```
 
 Key ideas:
@@ -171,7 +177,7 @@ All money is stored as **integer hundredths** of the display currency (value x 1
 | `transactions`   | `id, date, categoryId, type, recurringId, [recurringId+date]` | `type` is `'expense'` (income is reserved), `amount` in satang, `source` is `'manual'`, `'recurring'` or `'import'`, optional `title` and `recurringId`.                                                                                      |
 | `recurringRules` | `id, status`                                                  | Bills: `title`, `amount`, `categoryId`, `cycle` (`monthly` or `yearly`), `startDate` (first billing date; day and month repeat from it), optional `endDate`, `status` (`active` or `paused`), `generatedThrough`, `createdAt`, `updatedAt`.   |
 | `budgets`        | `id, month, categoryId, [month+categoryId]`                   | Reserved for Phase 2 budgeting. No UI in v1.                                                                                                                                                                                                  |
-| `meta`           | `key`                                                         | `seeded`, `saveOnCategoryTap`.                                                                                                                                                                                                                |
+| `meta`           | `key`                                                         | `seeded`, `saveOnCategoryTap`, `lastBackupDate`, `backupSnoozeUntil`, `backupRemindOff`.                                                                                                                                                      |
 
 The database is at schema version 2. The single v2 upgrade turns notes into titles, gives untouched Thai default categories a `systemKey`, converts v1 recurring rules to bills and sets the currency to THB for existing installs (see DECISIONS.md).
 

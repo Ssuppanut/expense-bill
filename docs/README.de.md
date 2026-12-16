@@ -51,7 +51,7 @@ Alles wird **auf Ihrem Gerät** gespeichert. Es gibt keine Anmeldung und keinen 
 
 ### Eigene Kopie betreiben
 
-Sie können das Projekt klonen und sofort nutzen. Sie brauchen Node.js 20.19+ oder 22.12+ und npm.
+Sie können das Projekt klonen und sofort nutzen. Sie brauchen Node.js 22.22.2+ oder 24.15+ und npm.
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git

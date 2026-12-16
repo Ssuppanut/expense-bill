@@ -51,7 +51,7 @@ Abra **<https://expense-bill.vercel.app>**. Para dar uma olhada antes, toque em 
 
 ### Rodar a sua própria cópia
 
-Você pode clonar e usar na hora. É preciso ter Node.js 20.19+ ou 22.12+ e npm.
+Você pode clonar e usar na hora. É preciso ter Node.js 22.22.2+ ou 24.15+ e npm.
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git

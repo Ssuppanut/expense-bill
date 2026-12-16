@@ -51,7 +51,7 @@ My Expense 是一款小应用，适合想知道钱花在哪里，却不想用表
 
 ### 运行你自己的副本
 
-可以直接 clone 后使用。需要 Node.js 20.19+ 或 22.12+ 和 npm。
+可以直接 clone 后使用。需要 Node.js 22.22.2+ 或 24.15+ 和 npm。
 
 ```bash
 git clone https://github.com/Ssuppanut/expense-bill.git
