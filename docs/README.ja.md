@@ -6,7 +6,7 @@
 
 **今月、お金は何に消えた？** 速くて、プライベートで、オフラインでも使える支出管理アプリ。スマホでもブラウザでも使えます。
 
-[**アプリを開く**](https://expense-bill.vercel.app) · [不具合を報告](https://github.com/Ssuppanut/My-Expense/issues) · [プライバシー](https://expense-bill.vercel.app/privacy)
+[**アプリを開く**](https://expense-bill.vercel.app) · [不具合を報告](https://github.com/Ssuppanut/expense-bill/issues) · [プライバシー](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · [ไทย](README.th.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Bahasa Indonesia](README.id.md) · **日本語** · [한국어](README.ko.md) · [Português](README.pt.md) · [中文](README.zh.md)
 
@@ -51,11 +51,11 @@ My Expense は、表計算ソフトもアカウントも広告もなしで、お
 
 ### 自分用のコピーを動かす
 
-clone してすぐ使えます。Node.js 20.19+ または 22.12+ と npm が必要です。
+clone してすぐ使えます。Node.js 22.22.2+ または 24.15+ と npm が必要です。
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```

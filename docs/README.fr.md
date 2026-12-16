@@ -6,7 +6,7 @@
 
 **Où est passé mon argent ce mois-ci ?** Un suivi de dépenses rapide et privé qui fonctionne hors ligne, sur mobile comme dans le navigateur.
 
-[**Ouvrir l’app**](https://expense-bill.vercel.app) · [Signaler un bug](https://github.com/Ssuppanut/My-Expense/issues) · [Confidentialité](https://expense-bill.vercel.app/privacy)
+[**Ouvrir l’app**](https://expense-bill.vercel.app) · [Signaler un bug](https://github.com/Ssuppanut/expense-bill/issues) · [Confidentialité](https://expense-bill.vercel.app/privacy)
 
 [English](../README.md) · [ไทย](README.th.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt.md) · [中文](README.zh.md)
 
@@ -51,11 +51,11 @@ Ouvrez **<https://expense-bill.vercel.app>**. Pour regarder d’abord, touchez �
 
 ### Lancer votre propre copie
 
-Vous pouvez le cloner et l’utiliser tout de suite. Il faut Node.js 20.19+ ou 22.12+ et npm.
+Vous pouvez le cloner et l’utiliser tout de suite. Il faut Node.js 22.22.2+ ou 24.15+ et npm.
 
 ```bash
-git clone https://github.com/Ssuppanut/My-Expense.git
-cd My-Expense
+git clone https://github.com/Ssuppanut/expense-bill.git
+cd expense-bill
 npm install
 npm run dev
 ```
