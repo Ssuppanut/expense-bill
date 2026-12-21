@@ -87,3 +87,7 @@ La structure du code, le modèle de données, les scripts, les tests et l’ajou
 ## Traductions
 
 L’app et cette page existent en 10 langues. Toutes les traductions ont été écrites par un assistant IA et doivent être relues par des locuteurs natifs. Les pull requests qui améliorent une traduction sont les bienvenues.
+
+## Licence
+
+Expense Bill est publié sous la [Apache License 2.0](../LICENSE).

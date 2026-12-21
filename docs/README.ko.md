@@ -87,3 +87,7 @@ Google 로그인은 Google Cloud에 등록한 주소에 묶여 있어서, 다른
 ## 번역
 
 앱과 이 페이지는 10개 언어로 제공됩니다. 모든 번역은 AI 어시스턴트가 작성했으며 원어민의 검수가 필요합니다. 번역을 개선하는 pull request를 환영합니다.
+
+## 라이선스
+
+Expense Bill는 [Apache License 2.0](../LICENSE)으로 배포됩니다.

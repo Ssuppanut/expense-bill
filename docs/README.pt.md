@@ -87,3 +87,7 @@ A estrutura do código, o modelo de dados, os scripts, os testes e como adiciona
 ## Traduções
 
 O app e esta página existem em 10 idiomas. Todas as traduções foram escritas por um assistente de IA e precisam de revisão por falantes nativos. Pull requests que melhorem uma tradução são muito bem-vindos.
+
+## Licença
+
+O Expense Bill é distribuído sob a [Apache License 2.0](../LICENSE).

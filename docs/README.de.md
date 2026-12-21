@@ -87,3 +87,7 @@ Code-Aufbau, Datenmodell, Skripte, Tests und das Hinzufügen einer Sprache stehe
 ## Übersetzungen
 
 App und diese Seite gibt es in 10 Sprachen. Alle Übersetzungen stammen von einem KI-Assistenten und sollten von Muttersprachlern geprüft werden. Pull Requests, die eine Übersetzung verbessern, sind sehr willkommen.
+
+## Lizenz
+
+Expense Bill steht unter der [Apache License 2.0](../LICENSE).

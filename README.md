@@ -14,6 +14,7 @@
 ![Offline first](https://img.shields.io/badge/offline-first-171717)
 ![Languages](https://img.shields.io/badge/languages-10-8b5cf6)
 ![Currencies](https://img.shields.io/badge/currencies-20-f97316)
+![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 ![React](https://img.shields.io/badge/React-19-149eca)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 
@@ -205,3 +206,7 @@ The bundle is picked up automatically as a lazy chunk and precached for offline 
 All translations were written by an AI assistant and need review by native speakers.
 
 See [DECISIONS.md](./DECISIONS.md) for choices made where the spec was silent.
+
+## License
+
+Expense Bill is released under the [Apache License 2.0](./LICENSE).

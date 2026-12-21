@@ -87,3 +87,7 @@ Google 登录与 Google Cloud 中登记的地址绑定，所以在其他域名�
 ## 翻译
 
 应用和本页提供 10 种语言。所有翻译均由 AI 助手撰写，需要母语者审校。欢迎提交改进翻译的 pull request。
+
+## 许可证
+
+Expense Bill 采用 [Apache License 2.0](../LICENSE) 发布。

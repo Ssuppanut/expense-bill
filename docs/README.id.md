@@ -87,3 +87,7 @@ Struktur kode, model data, skrip, pengujian, dan cara menambah bahasa ada di [RE
 ## Terjemahan
 
 Aplikasi dan halaman ini tersedia dalam 10 bahasa. Semua terjemahan ditulis oleh asisten AI dan perlu ditinjau penutur asli. Pull request yang memperbaiki terjemahan sangat diterima.
+
+## Lisensi
+
+Expense Bill dirilis dengan [Apache License 2.0](../LICENSE).
