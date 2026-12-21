@@ -1,7 +1,7 @@
 {
   "app": {
     "skipToContent": "Skip to content",
-    "title": "Monthly Expense Summary"
+    "title": "Expense Bill"
   },
   "nav": {
     "label": "Main menu",
@@ -146,7 +146,8 @@
     "data": "Data",
     "dataDesc": "Back up, import and export data",
     "version": "Version {{version}}",
-    "pickTheme": "Choose theme"
+    "pickTheme": "Choose theme",
+    "feedback": "Report a bug / Feedback"
   },
   "categories": {
     "title": "Categories",
@@ -351,7 +352,7 @@
     "chooseMonthYear": "Choose month and year"
   },
   "welcome": {
-    "title": "Welcome to My Expense",
+    "title": "Welcome to Expense Bill",
     "subtitle": "Where do you want to keep your data?",
     "device": "On this device",
     "deviceDesc": "Start right away. Your data stays on this device.",
@@ -368,13 +369,13 @@
     "link": "Privacy policy",
     "title": "Privacy Policy",
     "updated": "Last updated: {{date}}",
-    "intro": "My Expense is a personal expense tracker that runs in your browser. This page explains what happens to your data.",
+    "intro": "Expense Bill is a personal expense tracker that runs in your browser. This page explains what happens to your data.",
     "dataTitle": "Your data stays on your device",
     "dataBody": "Everything you enter (items, categories, bills and settings) is stored only in your browser, on your own device. The developer has no server for it, cannot see it and does not collect it. If you clear your browser data or uninstall the app, it is deleted, so keep a backup.",
     "driveTitle": "Google Drive (optional)",
     "driveBody": "If you choose to connect Google Drive, the app asks for one permission: to see and manage its own private folder in your Drive (drive.appdata). It saves one backup file there and reads it back when you restore. It cannot see any other file in your Drive. The file goes directly between your device and Google, not through any server of ours.",
     "googleTitle": "Google user data",
-    "googleBody": "My Expense's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. The app uses Google data only to save and restore your backup, and does not use it for advertising or share it with anyone.",
+    "googleBody": "Expense Bill's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. The app uses Google data only to save and restore your backup, and does not use it for advertising or share it with anyone.",
     "sharingTitle": "No tracking and no sharing",
     "sharingBody": "The app has no accounts, no analytics, no advertising and no third-party trackers. Your data is not sold, shared or used for anything else.",
     "controlTitle": "Your control",
@@ -382,5 +383,10 @@
     "contactTitle": "Contact",
     "contactBody": "For questions about this policy, use the project's issue page on GitHub.",
     "contactLink": "Open the issue page on GitHub"
+  },
+  "inAppBrowser": {
+    "title": "Open in Safari or Chrome",
+    "body": "You are in an in-app browser. Tap the menu (...) then \"Open in Safari\" or \"Open in Chrome\" so your offline data stays safe, the app can be installed, and Google Drive sign-in works.",
+    "dismiss": "Dismiss"
   }
 }

@@ -9,6 +9,7 @@ import { useQuickAdd } from '@/components/quick-add/context';
 import { FloatingAddButton } from '@/components/FloatingAddButton';
 import { Toaster } from '@/components/ui/sonner';
 import { Welcome } from '@/components/welcome/Welcome';
+import { InAppBrowserBanner } from '@/components/InAppBrowserBanner';
 import { db } from '@/db/db';
 import { isWelcomeDone, markWelcomeDone, subscribeWelcome } from '@/lib/welcome';
 import { useRecurringRunner } from '@/hooks/useRecurringRunner';
@@ -92,6 +93,7 @@ export function Layout() {
             ))}
           </ul>
         </nav>
+        <InAppBrowserBanner />
         <main
           id="main"
           className="mx-auto w-full max-w-[640px] px-4 pt-4 pb-[calc(6rem+env(safe-area-inset-bottom))] md:pb-12"

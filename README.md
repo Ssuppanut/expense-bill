@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="public/icon.svg" alt="My Expense app icon" width="96" height="96" />
+<img src="public/icon.svg" alt="Expense Bill app icon" width="96" height="96" />
 
-# My Expense
+# Expense Bill
 
 **Where did my money go this month?** A fast, private expense tracker that works offline, on your phone or in the browser.
 
@@ -29,7 +29,7 @@
 
 ## What it is
 
-My Expense is a small app for people who want to know where their money goes without spreadsheets, accounts or ads. You type an amount, tap a category, and you are done. The summary shows the month at a glance.
+Expense Bill is a small app for people who want to know where their money goes without spreadsheets, accounts or ads. You type an amount, tap a category, and you are done. The summary shows the month at a glance.
 
 Everything is stored **on your device**. There is no sign-up and no server that holds your data. Backups are optional and under your control.
 

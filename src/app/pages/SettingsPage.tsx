@@ -50,10 +50,18 @@ export function SettingsPage() {
       <p className="pt-2 text-center text-sm text-muted-foreground">
         {t('settings.version', { version: __APP_VERSION__ })}
       </p>
-      <p className="text-center text-sm">
+      <p className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-center text-sm">
         <Link to="/privacy" className="text-muted-foreground underline underline-offset-4">
           {t('privacy.link')}
         </Link>
+        <a
+          href="https://github.com/Ssuppanut/expense-bill/issues"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-muted-foreground underline underline-offset-4"
+        >
+          {t('settings.feedback')}
+        </a>
       </p>
     </div>
   );

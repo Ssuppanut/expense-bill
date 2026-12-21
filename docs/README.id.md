@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../public/icon.svg" alt="My Expense" width="96" height="96" />
+<img src="../public/icon.svg" alt="Expense Bill" width="96" height="96" />
 
-# My Expense
+# Expense Bill
 
 **Ke mana uang saya bulan ini?** Pencatat pengeluaran yang cepat dan privat, bisa dipakai offline di ponsel maupun browser.
 
@@ -22,7 +22,7 @@
 
 ## Apa ini
 
-My Expense adalah aplikasi kecil untuk Anda yang ingin tahu ke mana uang pergi tanpa spreadsheet, akun, atau iklan. Ketik jumlah, ketuk kategori, selesai. Ringkasan menunjukkan bulan Anda sekilas.
+Expense Bill adalah aplikasi kecil untuk Anda yang ingin tahu ke mana uang pergi tanpa spreadsheet, akun, atau iklan. Ketik jumlah, ketuk kategori, selesai. Ringkasan menunjukkan bulan Anda sekilas.
 
 Semua data disimpan **di perangkat Anda**. Tidak ada pendaftaran dan tidak ada server yang menyimpan data Anda. Pencadangan bersifat opsional dan ada di tangan Anda.
 

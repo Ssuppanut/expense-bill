@@ -1,7 +1,7 @@
 {
   "app": {
     "skipToContent": "Ir al contenido",
-    "title": "Resumen mensual de gastos"
+    "title": "Expense Bill"
   },
   "nav": {
     "label": "Menú principal",
@@ -150,7 +150,8 @@
     "data": "Datos",
     "dataDesc": "Respaldar, importar y exportar datos",
     "version": "Versión {{version}}",
-    "pickTheme": "Elegir tema"
+    "pickTheme": "Elegir tema",
+    "feedback": "Informar de un error / Comentarios"
   },
   "categories": {
     "title": "Categorías",
@@ -367,7 +368,7 @@
     "chooseMonthYear": "Elegir mes y año"
   },
   "welcome": {
-    "title": "Te damos la bienvenida a My Expense",
+    "title": "Te damos la bienvenida a Expense Bill",
     "subtitle": "¿Dónde quieres guardar tus datos?",
     "device": "En este dispositivo",
     "deviceDesc": "Empieza ya. Tus datos se quedan en este dispositivo.",
@@ -385,13 +386,13 @@
     "link": "Política de privacidad",
     "title": "Política de privacidad",
     "updated": "Última actualización: {{date}}",
-    "intro": "My Expense es un registro personal de gastos que funciona en tu navegador. Esta página explica qué ocurre con tus datos.",
+    "intro": "Expense Bill es un registro personal de gastos que funciona en tu navegador. Esta página explica qué ocurre con tus datos.",
     "dataTitle": "Tus datos se quedan en tu dispositivo",
     "dataBody": "Todo lo que introduces (elementos, categorías, facturas y ajustes) se guarda solo en tu navegador, en tu propio dispositivo. El desarrollador no tiene un servidor para ello, no puede verlo y no lo recopila. Si borras los datos del navegador o desinstalas la app, se eliminan, así que conserva una copia de seguridad.",
     "driveTitle": "Google Drive (opcional)",
     "driveBody": "Si decides conectar Google Drive, la app pide un solo permiso: ver y administrar su propia carpeta privada en tu Drive (drive.appdata). Guarda allí un archivo de copia de seguridad y lo lee cuando restauras. No puede ver ningún otro archivo de tu Drive. El archivo va directamente entre tu dispositivo y Google, sin pasar por ningún servidor nuestro.",
     "googleTitle": "Datos de usuario de Google",
-    "googleBody": "El uso y la transferencia por parte de My Expense de la información recibida de las API de Google cumple con la Google API Services User Data Policy, incluidos los requisitos de Uso limitado. La app usa los datos de Google solo para guardar y restaurar tu copia de seguridad, no para publicidad, y no los comparte con nadie.",
+    "googleBody": "El uso y la transferencia por parte de Expense Bill de la información recibida de las API de Google cumple con la Google API Services User Data Policy, incluidos los requisitos de Uso limitado. La app usa los datos de Google solo para guardar y restaurar tu copia de seguridad, no para publicidad, y no los comparte con nadie.",
     "sharingTitle": "Sin seguimiento ni cesión de datos",
     "sharingBody": "La app no tiene cuentas, analítica, publicidad ni rastreadores de terceros. Tus datos no se venden, no se comparten y no se usan para nada más.",
     "controlTitle": "Tu control",
@@ -399,5 +400,10 @@
     "contactTitle": "Contacto",
     "contactBody": "Si tienes preguntas sobre esta política, usa la página de incidencias del proyecto en GitHub.",
     "contactLink": "Abrir la página de incidencias en GitHub"
+  },
+  "inAppBrowser": {
+    "title": "Abre en Safari o Chrome",
+    "body": "Estás en un navegador integrado de otra app. Toca el menú (...) y elige \"Abrir en Safari\" o \"Abrir en Chrome\" para que tus datos sin conexión estén seguros, la app se pueda instalar y el inicio de sesión de Google Drive funcione.",
+    "dismiss": "Cerrar"
   }
 }

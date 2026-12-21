@@ -1,7 +1,7 @@
 {
   "app": {
     "skipToContent": "Zum Inhalt springen",
-    "title": "Monatliche Ausgabenübersicht"
+    "title": "Expense Bill"
   },
   "nav": {
     "label": "Hauptmenü",
@@ -146,7 +146,8 @@
     "data": "Daten",
     "dataDesc": "Daten sichern, importieren und exportieren",
     "version": "Version {{version}}",
-    "pickTheme": "Design wählen"
+    "pickTheme": "Design wählen",
+    "feedback": "Fehler melden / Feedback"
   },
   "categories": {
     "title": "Kategorien",
@@ -351,7 +352,7 @@
     "chooseMonthYear": "Monat und Jahr wählen"
   },
   "welcome": {
-    "title": "Willkommen bei My Expense",
+    "title": "Willkommen bei Expense Bill",
     "subtitle": "Wo möchtest du deine Daten speichern?",
     "device": "Auf diesem Gerät",
     "deviceDesc": "Sofort loslegen. Deine Daten bleiben auf diesem Gerät.",
@@ -368,13 +369,13 @@
     "link": "Datenschutzerklärung",
     "title": "Datenschutzerklärung",
     "updated": "Zuletzt aktualisiert: {{date}}",
-    "intro": "My Expense ist ein persönlicher Ausgabentracker, der in deinem Browser läuft. Diese Seite erklärt, was mit deinen Daten geschieht.",
+    "intro": "Expense Bill ist ein persönlicher Ausgabentracker, der in deinem Browser läuft. Diese Seite erklärt, was mit deinen Daten geschieht.",
     "dataTitle": "Deine Daten bleiben auf deinem Gerät",
     "dataBody": "Alles, was du eingibst (Einträge, Kategorien, Rechnungen und Einstellungen), wird nur in deinem Browser auf deinem eigenen Gerät gespeichert. Der Entwickler hat dafür keinen Server, kann die Daten nicht einsehen und sammelt sie nicht. Wenn du Browserdaten löschst oder die App deinstallierst, werden sie gelöscht. Lege daher eine Sicherung an.",
     "driveTitle": "Google Drive (optional)",
     "driveBody": "Wenn du Google Drive verbindest, fragt die App nach einer einzigen Berechtigung: den eigenen privaten Ordner in deinem Drive zu sehen und zu verwalten (drive.appdata). Dort speichert sie eine Sicherungsdatei und liest sie bei der Wiederherstellung wieder ein. Andere Dateien in deinem Drive kann sie nicht sehen. Die Datei geht direkt zwischen deinem Gerät und Google, nicht über einen Server von uns.",
     "googleTitle": "Google-Nutzerdaten",
-    "googleBody": "Die Nutzung und Weitergabe von Informationen, die My Expense von Google-APIs erhält, entspricht der Google API Services User Data Policy, einschließlich der Limited-Use-Anforderungen. Die App verwendet Google-Daten nur, um deine Sicherung zu speichern und wiederherzustellen, nicht für Werbung, und gibt sie an niemanden weiter.",
+    "googleBody": "Die Nutzung und Weitergabe von Informationen, die Expense Bill von Google-APIs erhält, entspricht der Google API Services User Data Policy, einschließlich der Limited-Use-Anforderungen. Die App verwendet Google-Daten nur, um deine Sicherung zu speichern und wiederherzustellen, nicht für Werbung, und gibt sie an niemanden weiter.",
     "sharingTitle": "Kein Tracking, keine Weitergabe",
     "sharingBody": "Die App hat keine Konten, keine Analysen, keine Werbung und keine Tracker von Dritten. Deine Daten werden nicht verkauft, weitergegeben oder anderweitig verwendet.",
     "controlTitle": "Deine Kontrolle",
@@ -382,5 +383,10 @@
     "contactTitle": "Kontakt",
     "contactBody": "Bei Fragen zu dieser Erklärung nutze die Issue-Seite des Projekts auf GitHub.",
     "contactLink": "Issue-Seite auf GitHub öffnen"
+  },
+  "inAppBrowser": {
+    "title": "In Safari oder Chrome öffnen",
+    "body": "Du bist in einem In-App-Browser. Tippe auf das Menü (...) und dann auf \"In Safari öffnen\" oder \"In Chrome öffnen\", damit deine Offline-Daten sicher bleiben, die App installiert werden kann und die Google-Drive-Anmeldung funktioniert.",
+    "dismiss": "Schließen"
   }
 }
