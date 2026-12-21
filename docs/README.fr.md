@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../public/icon.svg" alt="My Expense" width="96" height="96" />
+<img src="../public/icon.svg" alt="Expense Bill" width="96" height="96" />
 
-# My Expense
+# Expense Bill
 
 **Où est passé mon argent ce mois-ci ?** Un suivi de dépenses rapide et privé qui fonctionne hors ligne, sur mobile comme dans le navigateur.
 
@@ -22,7 +22,7 @@
 
 ## De quoi s’agit-il
 
-My Expense est une petite app pour savoir où va votre argent, sans tableur, sans compte et sans publicité. Vous saisissez un montant, touchez une catégorie, et c’est fini. Le résumé montre le mois d’un coup d’œil.
+Expense Bill est une petite app pour savoir où va votre argent, sans tableur, sans compte et sans publicité. Vous saisissez un montant, touchez une catégorie, et c’est fini. Le résumé montre le mois d’un coup d’œil.
 
 Tout est stocké **sur votre appareil**. Il n’y a ni inscription ni serveur qui conserve vos données. Les sauvegardes sont facultatives et restent entre vos mains.
 
@@ -87,3 +87,7 @@ La structure du code, le modèle de données, les scripts, les tests et l’ajou
 ## Traductions
 
 L’app et cette page existent en 10 langues. Toutes les traductions ont été écrites par un assistant IA et doivent être relues par des locuteurs natifs. Les pull requests qui améliorent une traduction sont les bienvenues.
+
+## Licence
+
+Expense Bill est publié sous la [Apache License 2.0](../LICENSE).

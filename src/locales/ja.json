@@ -1,7 +1,7 @@
 {
   "app": {
     "skipToContent": "本文へスキップ",
-    "title": "月間支出サマリー"
+    "title": "Expense Bill"
   },
   "nav": {
     "label": "メインメニュー",
@@ -142,7 +142,8 @@
     "data": "データ",
     "dataDesc": "バックアップ、インポート、エクスポート",
     "version": "バージョン {{version}}",
-    "pickTheme": "テーマを選択"
+    "pickTheme": "テーマを選択",
+    "feedback": "バグ報告 / フィードバック"
   },
   "categories": {
     "title": "カテゴリ",
@@ -335,7 +336,7 @@
     "chooseMonthYear": "年と月を選択"
   },
   "welcome": {
-    "title": "My Expense へようこそ",
+    "title": "Expense Bill へようこそ",
     "subtitle": "データをどこに保存しますか？",
     "device": "この端末に保存",
     "deviceDesc": "すぐに始められます。データはこの端末に残ります。",
@@ -351,13 +352,13 @@
     "link": "プライバシーポリシー",
     "title": "プライバシーポリシー",
     "updated": "最終更新日: {{date}}",
-    "intro": "My Expense は、ブラウザ上で動作する個人用の支出管理アプリです。このページでは、データがどう扱われるかを説明します。",
+    "intro": "Expense Bill は、ブラウザ上で動作する個人用の支出管理アプリです。このページでは、データがどう扱われるかを説明します。",
     "dataTitle": "データはお使いの端末に残ります",
     "dataBody": "入力した内容（項目、カテゴリ、請求、設定）は、お使いの端末のブラウザ内にのみ保存されます。開発者にはそのためのサーバーがなく、内容を見ることも収集することもありません。ブラウザのデータを消去したりアプリを削除したりすると削除されるため、バックアップを取っておいてください。",
     "driveTitle": "Google ドライブ（任意）",
     "driveBody": "Google ドライブを接続すると、アプリは1つの権限だけを求めます。ドライブ内のアプリ専用の非公開フォルダの表示と管理です（drive.appdata）。そこにバックアップファイルを1つ保存し、復元時に読み込みます。ドライブ内の他のファイルは見られません。ファイルはお使いの端末と Google の間で直接やり取りされ、当方のサーバーは経由しません。",
     "googleTitle": "Google ユーザーデータ",
-    "googleBody": "My Expense による Google API から受け取った情報の使用および転送は、Limited Use（限定的使用）の要件を含む Google API Services User Data Policy に準拠します。アプリは Google のデータをバックアップの保存と復元にのみ使用し、広告には使用せず、誰とも共有しません。",
+    "googleBody": "Expense Bill による Google API から受け取った情報の使用および転送は、Limited Use（限定的使用）の要件を含む Google API Services User Data Policy に準拠します。アプリは Google のデータをバックアップの保存と復元にのみ使用し、広告には使用せず、誰とも共有しません。",
     "sharingTitle": "追跡も共有もしません",
     "sharingBody": "このアプリにはアカウント、分析、広告、第三者のトラッカーはありません。データが販売、共有、その他の目的に使われることはありません。",
     "controlTitle": "お客様による管理",
@@ -365,5 +366,10 @@
     "contactTitle": "お問い合わせ",
     "contactBody": "このポリシーに関するご質問は、GitHub のプロジェクトの Issue ページをご利用ください。",
     "contactLink": "GitHub の Issue ページを開く"
+  },
+  "inAppBrowser": {
+    "title": "Safari または Chrome で開く",
+    "body": "アプリ内ブラウザで開いています。メニュー (...) から「Safari で開く」または「Chrome で開く」を選ぶと、オフラインのデータが安全に保たれ、アプリのインストールと Google ドライブへのログインが使えます。",
+    "dismiss": "閉じる"
   }
 }

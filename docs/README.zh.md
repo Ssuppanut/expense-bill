@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="../public/icon.svg" alt="My Expense" width="96" height="96" />
+<img src="../public/icon.svg" alt="Expense Bill" width="96" height="96" />
 
-# My Expense
+# Expense Bill
 
 **这个月的钱花到哪里去了？** 一款快速、私密、可离线使用的记账应用，手机和浏览器都能用。
 
@@ -22,7 +22,7 @@
 
 ## 这是什么
 
-My Expense 是一款小应用，适合想知道钱花在哪里，却不想用表格、不想注册账号、也不想看广告的人。输入金额，点一下分类，就记好了。概览页让你一眼看清这个月。
+Expense Bill 是一款小应用，适合想知道钱花在哪里，却不想用表格、不想注册账号、也不想看广告的人。输入金额，点一下分类，就记好了。概览页让你一眼看清这个月。
 
 所有数据都保存在**你的设备上**。无需注册，也没有保存你数据的服务器。备份是可选的，由你自己掌控。
 
@@ -87,3 +87,7 @@ Google 登录与 Google Cloud 中登记的地址绑定，所以在其他域名�
 ## 翻译
 
 应用和本页提供 10 种语言。所有翻译均由 AI 助手撰写，需要母语者审校。欢迎提交改进翻译的 pull request。
+
+## 许可证
+
+Expense Bill 采用 [Apache License 2.0](../LICENSE) 发布。

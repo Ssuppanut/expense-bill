@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="public/icon.svg" alt="My Expense app icon" width="96" height="96" />
+<img src="public/icon.svg" alt="Expense Bill app icon" width="96" height="96" />
 
-# My Expense
+# Expense Bill
 
 **Where did my money go this month?** A fast, private expense tracker that works offline, on your phone or in the browser.
 
@@ -14,6 +14,7 @@
 ![Offline first](https://img.shields.io/badge/offline-first-171717)
 ![Languages](https://img.shields.io/badge/languages-10-8b5cf6)
 ![Currencies](https://img.shields.io/badge/currencies-20-f97316)
+![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 ![React](https://img.shields.io/badge/React-19-149eca)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 
@@ -29,7 +30,7 @@
 
 ## What it is
 
-My Expense is a small app for people who want to know where their money goes without spreadsheets, accounts or ads. You type an amount, tap a category, and you are done. The summary shows the month at a glance.
+Expense Bill is a small app for people who want to know where their money goes without spreadsheets, accounts or ads. You type an amount, tap a category, and you are done. The summary shows the month at a glance.
 
 Everything is stored **on your device**. There is no sign-up and no server that holds your data. Backups are optional and under your control.
 
@@ -205,3 +206,7 @@ The bundle is picked up automatically as a lazy chunk and precached for offline 
 All translations were written by an AI assistant and need review by native speakers.
 
 See [DECISIONS.md](./DECISIONS.md) for choices made where the spec was silent.
+
+## License
+
+Expense Bill is released under the [Apache License 2.0](./LICENSE).
